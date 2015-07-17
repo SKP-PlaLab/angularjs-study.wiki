@@ -29,4 +29,7 @@
             $scope.inputValue = msg.data.message;
         });
 
-## 
+## 참고 
+- $emit은 모든 부모 scope로 event를 전달한다.
+- $emit을 통해 전달된 event는 가장 가까운 부모 scope에 먼저 전달된다.
+- 부모 scope으로 계속 event가 전달되는 것을 막으려면 `event.stopPropagation()`을 이용한다.
